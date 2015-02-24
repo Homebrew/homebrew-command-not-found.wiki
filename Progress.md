@@ -3,10 +3,10 @@
 * Homebrew formulae: 3013
 * Imported formulae: 875
 
-## 2015-02-24 (52%)
+## 2015-02-24 (54%)
 
 * Homebrew formulae: 3014
-* Imported formulae: 1591
+* Imported formulae: 1645
 
 ---
 
