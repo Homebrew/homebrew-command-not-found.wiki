@@ -16,5 +16,5 @@
 ## 2015-02-26 (97%)
 
 * Homebrew formulae: 3018
-* Imported formulae: 2928
-* [95 missing formulae](https://gist.github.com/bfontaine/c9ee21976f13bad7e624)
+* Imported formulae: 2941
+* [85 missing formulae](https://gist.github.com/bfontaine/c9ee21976f13bad7e624)
